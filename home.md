@@ -1,0 +1,1 @@
+Caso de uso 15 - Respaldo de conexiones de señal V-16
