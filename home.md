@@ -43,3 +43,6 @@ A continuación se describe el conjunto de atributos requeridos, con la longitud
 |              | EPE_horiz          | 2    | Error de posición horizontal (metros), entero                                   |
 |              | Satelites          | 2    | Numero de satelites                                                             |
 |              | HDOP               | 5    | Horizontal dilution of precision * 100, entero                                  |
+
+
+Los atributos relativos a mensaje, dispositivo y calidad se darán en formato texto y los de localización en texto. Se ha consultado con los fabricantes de hardware y se ha obtenido que esta es la solución más eficiente desde el punto de vista del chip que gestiona el dispositivo
