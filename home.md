@@ -46,4 +46,9 @@ A continuación se describe el conjunto de atributos requeridos, con la longitud
 |              | HDOP               | 5    | Horizontal dilution of precision * 100, entero                                  |
 
 
-Los atributos relativos a mensaje, dispositivo y calidad se darán en formato texto y los de localización en texto. Se ha consultado con los fabricantes de hardware y se ha obtenido que esta es la solución más eficiente desde el punto de vista del chip que gestiona el dispositivo
+Los atributos relativos a mensaje, dispositivo y calidad se darán en formato texto y los de localización en texto. Se ha consultado con los fabricantes de hardware y se ha obtenido que esta es la solución más eficiente desde el punto de vista del chip que gestiona el dispositivo.
+
+A continuación, se muestran dos ejemplos de tramas que siguen el formato anterior. La primera trama se corresponde con el inicio de una incidencia, la segunda, con el final de la misma tras varios mensajes.
+
+1. 125001100171060101yFjRSR5I01100123456789ABCDEF12345678001000100010ABCCBAXXXXXN40.509784W003.743978202209020844180100020500001
+2. 125001201571060101yFjRSR5I01100123456789ABCDEF12345678001000100010ABCCBAXXXXXN40.509784W003.743978202209020844190100020500001
