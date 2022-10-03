@@ -19,14 +19,13 @@ A continuación se describe el conjunto de atributos requeridos, con la longitud
 |--------------|--------------------|------|---------------------------------------------------------------------------------|
 | mensaje      | Longitud           | 3    | Longitud de la trama actual                                                     |
 |              | Versión de Trama   | 3    | Versión de la trama                                                             |
-|              | Tipo de Trama      | 1    | Tipo de Trama: 0=Reporte Batería, 1=Incidencia, 2 =Fin de inicidencia           |
+|              | Tipo de Trama      | 1    | Tipo de Trama: 0=Inicio Incidencia, 1=Incidencia, 2 =Fin de inicidencia           |
 |              | Secuencia          | 3    | Número secuencial incrementado por trama transmitida , reiniciado por incidente |
 | dispositivo  | ID Fabricante      | 4    | ID del fabricante proporcionado por DGT3.0 [Enlace a su documentación](https://gitlab.cs.cmobility30.es/dgt3.0_esp/caso-de-uso-1/-/wikis/publicacion/Evento)                                     |
 |              | Versión SW         | 2    | Versión de Software                                                             |
 |              | Versión HW         | 2    | Versión de Hardware                                                             |
-|              | ID del dispositivo | 8    | Major, entero                                                                   |
-|              |                    |      | Minor, entero                                                                   |
-| calidad      | Batería            | 2    | Entero Volts*10.                                                                |
+|              | ID del dispositivo | 8    | Número entero que identificará inequívocamente al dispositivo.                                                                |
+| calidad      | Batería            | 2    | Número de Voltios multiplicado por diez, en formato entero.                                                                |
 |              | Tiempo Activación  | 3    | Tiempo despierto desde que se presiona el pulsador (minutos)                    |
 |              | IMEI               | 15   | Cadena de caracteres ASCII. IMEI="000000000000000"                              |
 |              | Celda + ECL        | 8    | ID de la celda 30bit (realmente se usan 28) + ECL                               |
@@ -47,6 +46,8 @@ A continuación se describe el conjunto de atributos requeridos, con la longitud
 
 
 Los atributos relativos a mensaje, dispositivo y calidad se darán en formato texto y los de localización en texto. Se ha consultado con los fabricantes de hardware y se ha obtenido que esta es la solución más eficiente desde el punto de vista del chip que gestiona el dispositivo.
+
+El relleno de los campos se realizará con ceros a la izquierda
 
 A continuación, se muestran dos ejemplos de tramas que siguen el formato anterior. La primera trama se corresponde con el inicio de una incidencia, la segunda, con el final de la misma tras varios mensajes.
 
