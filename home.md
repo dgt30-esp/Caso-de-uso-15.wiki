@@ -53,3 +53,8 @@ A continuación, se muestran dos ejemplos de tramas que siguen el formato anteri
 
 1. 125001100171060101yFjRSR5I0110012345678987654312345678001000100010ABCCBAXXXXXN40.509784W003.743978202209020844180100020500001
 2. 125001201571060101yFjRSR5I0110012345678987654312345678001000100010ABCCBAXXXXXN40.509784W003.743978202209020844190100020500001
+
+**Nota sobre falta de posicionamiento en el mensaje**
+
+En caso de que no se pueda obtener la información de localización del GPS se generarían tramas sin esta. No será necesario el envío de las mismas a la plataforma.
+
