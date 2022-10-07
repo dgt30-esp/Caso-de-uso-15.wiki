@@ -47,7 +47,7 @@ A continuación se describe el conjunto de atributos requeridos, con la longitud
 
 Los atributos relativos a mensaje, dispositivo y calidad se darán en formato texto y los de localización en texto. Se ha consultado con los fabricantes de hardware y se ha obtenido que esta es la solución más eficiente desde el punto de vista del chip que gestiona el dispositivo.
 
-El relleno de los campos se realizará con ceros a la izquierda
+En caso de que alguno de los campos utilice menos carácteres de los definidos en la tabla anterior, dicho campo deberá ser completado con tantos 0s a la izquierda como sean necesarios para alcanzar el número de carácteres establecidos para dicho campo.
 
 A continuación, se muestran dos ejemplos de tramas que siguen el formato anterior. La primera trama se corresponde con el inicio de una incidencia, la segunda, con el final de la misma tras varios mensajes.
 
