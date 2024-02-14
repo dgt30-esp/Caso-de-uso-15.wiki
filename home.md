@@ -21,7 +21,7 @@ A continuación se describe el conjunto de atributos requeridos, con la longitud
 |              | Versión de Trama   | 3    | Versión de la trama                                                             |
 |              | Tipo de Trama      | 1    | Tipo de Trama: 0=Inicio Incidencia, 1=Incidencia, 2 =Fin de inicidencia           |
 |              | Secuencia          | 3    | Número secuencial incrementado por trama transmitida , reiniciado por incidente |
-| dispositivo  | ID Fabricante      | 4    | ID del fabricante proporcionado por DGT3.0 [Enlace a su documentación](https://gitlab.cs.cmobility30.es/dgt3.0_esp/caso-de-uso-1/-/wikis/publicacion/Evento)                                     |
+| dispositivo  | ID Fabricante      | 4    | ID del fabricante proporcionado por DGT3.0 [Enlace a su documentación](https://gitlab.devops.cmobility30.es/dgt3.0_esp/caso-de-uso-1/-/wikis/publicacion/Evento)                                     |
 |              | Versión SW         | 2    | Versión de Software                                                             |
 |              | Versión HW         | 2    | Versión de Hardware                                                             |
 |              | ID del dispositivo | 8    | Número entero que identificará inequívocamente al dispositivo.                                                                |
