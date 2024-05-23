@@ -7,7 +7,7 @@ El presente documento se elabora con el objetivo de servir de guía para el desa
 
 **2.	Antecedentes**
 
-Con fecha 23 de mayo de 2022 se ha publicado el Escrito Directriz MOV 3/2022: Proceso para la certificación de señales V16 conectadas a DGT 3.0. [[https://www.dgt.es/muevete-con-seguridad/conoce-las-normas-de-trafico/todas-las-normas/]](https://www.dgt.es/muevete-con-seguridad/conoce-las-normas-de-trafico/todas-las-normas/) Como complemento al mismo, se publica una guía con la longitud de los campos a los que se hace referencia en dicha normativa y en la Resolución de 30 de noviembre de 2021, de la Dirección General de Tráfico, por la que se define el protocolo y el formato para el envío de datos desde la señal V-16 al Punto de Acceso Nacional, en el ámbito de la Directiva 2010/40/UE del Parlamento Europeo y del Consejo, de 7 de julio de 2010, por la que se establece el marco para la implantación de los sistemas de transporte inteligente en el sector del transporte por carretera.
+Con fecha 23 de mayo de 2022 se ha publicado el Escrito Directriz MOV 3/2022: Proceso para la certificación de señales V16 conectadas a DGT 3.0. [https://www.dgt.es/muevete-con-seguridad/conoce-las-normas-de-trafico/todas-las-normas/](https://www.dgt.es/muevete-con-seguridad/conoce-las-normas-de-trafico/todas-las-normas/) Como complemento al mismo, se publica una guía con la longitud de los campos a los que se hace referencia en dicha normativa y en la Resolución de 30 de noviembre de 2021, de la Dirección General de Tráfico, por la que se define el protocolo y el formato para el envío de datos desde la señal V-16 al Punto de Acceso Nacional, en el ámbito de la Directiva 2010/40/UE del Parlamento Europeo y del Consejo, de 7 de julio de 2010, por la que se establece el marco para la implantación de los sistemas de transporte inteligente en el sector del transporte por carretera.
 
 **3.	Modelo de datos**
 
@@ -21,7 +21,7 @@ A continuación se describe el conjunto de atributos requeridos, con la longitud
 |              | Versión de Trama   | 3    | Versión de la trama                                                             |
 |              | Tipo de Trama      | 1    | Tipo de Trama: 0=Inicio Incidencia, 1=Incidencia, 2 =Fin de inicidencia           |
 |              | Secuencia          | 3    | Número secuencial incrementado por trama transmitida , reiniciado por incidente |
-| dispositivo  | ID Fabricante      | 4    | ID del fabricante proporcionado por DGT3.0 [Enlace a su documentación](https://gitlab.devops.cmobility30.es/dgt3.0_esp/caso-de-uso-1/-/wikis/publicacion/Evento)                                     |
+| dispositivo  | ID Fabricante      | 4    | ID del fabricante proporcionado por DGT3.0 [Enlace a su documentación](https://github.com/dgt30-esp/Caso-de-uso-1/wiki/evento)                                     |
 |              | Versión SW         | 2    | Versión de Software                                                             |
 |              | Versión HW         | 2    | Versión de Hardware                                                             |
 |              | ID del dispositivo | 8    | Número entero que identificará inequívocamente al dispositivo.                                                                |
