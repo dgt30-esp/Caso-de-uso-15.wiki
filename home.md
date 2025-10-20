@@ -20,7 +20,7 @@ A continuación se describe el conjunto de atributos requeridos, con la longitud
 | mensaje      | Longitud           | 3    | Longitud de la trama actual                                                     |
 |              | Versión de Trama   | 3    | Versión de la trama                                                             |
 |              | Tipo de Trama      | 1    | Tipo de Trama: 0=Inicio Incidencia, 1=Incidencia, 2 =Fin de inicidencia           |
-|              | Secuencia          | 3    | Número secuencial incrementado por trama transmitida , reiniciado por incidente |
+|              | Secuencia          | 3    | Número secuencial incrementado por trama transmitida , reiniciado por incidente. La primera secuencia debe ser 000 |
 | dispositivo  | ID Fabricante      | 4    | ID del fabricante proporcionado por DGT3.0 [Enlace a su documentación](https://github.com/dgt30-esp/Caso-de-uso-1/wiki/evento)                                     |
 |              | Versión SW         | 2    | Versión de Software                                                             |
 |              | Versión HW         | 2    | Versión de Hardware                                                             |
