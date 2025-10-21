@@ -51,7 +51,7 @@ En caso de que alguno de los campos utilice menos carácteres de los definidos e
 
 A continuación, se muestran dos ejemplos de tramas que siguen el formato anterior. La primera trama se corresponde con el inicio de una incidencia, la segunda, con el final de la misma tras varios mensajes.
 
-1. 125001100171060101yFjRSR5I0110012345678987654312345678001000100010ABCCBAXXXXXN40.509784W003.743978202209020844180100020500001
+1. 125001000071060101yFjRSR5I0110012345678987654312345678001000100010ABCCBAXXXXXN40.509784W003.743978202209020844180100020500001
 2. 125001201571060101yFjRSR5I0110012345678987654312345678001000100010ABCCBAXXXXXN40.509784W003.743978202209020844190100020500001
 
 **Nota sobre falta de posicionamiento en el mensaje**
